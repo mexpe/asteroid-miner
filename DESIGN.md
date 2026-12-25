@@ -1,14 +1,16 @@
-# Asteroid Miner
+# Asteroid Miner V0.5
 Browser game 3D, Babylon.js, JavaScript ES modules. PC e smartphone.
 
-## Roadmap
-- V0.1: campo di 10 asteroidi voxel, camera orbitale, selezione.
-- V0.2: volo e atterraggio.
-- V0.3: astronauta in terza persona, gravità locale.
-- V0.4: scavo e raccolta.
-- V0.5: zaino e stiva.
+## Implementato
+- 10 asteroidi voxel procedurali, materiali roccia, ferro, rame, oro.
+- Volo, atterraggio assistito, astronauta in terza persona.
+- Scavo a distanza massima 3 unità, selezione tramite tap/click o direzione astronauta, evidenziazione del bersaglio.
+- Zaino 20 unità, stiva 200, deposito vicino alla nave o al rientro.
+- Movimento su superfici e passaggi scavati con due blocchi liberi sopra il pavimento. Gravità verticale semplificata.
+- Zona di atterraggio protetta; scavo sotto i piedi consentito solo con blocco sottostante.
 
-V0.1 conserva i voxel in una mappa e genera solo i blocchi esposti, raggruppati per materiale. La rimozione è predisposta nel modello ma non ancora collegata ai comandi. Nessun backend. Babylon.js viene caricato da CDN.
+## Comandi
+WASD movimento, R/F quota, E atterraggio/decollo, Q esci/sali, Spazio scava, T deposita. Pulsanti touch equivalenti. Trascina per ruotare la camera.
 
-## Test
-Pubblicare main / root tramite Settings > Pages, oppure servire la cartella con un server HTTP locale. Verificare caricamento, rotazione, zoom e selezione su PC e smartphone.
+## Limiti
+Stato in memoria, nessun salvataggio, nessuna economia, nessuna gravità radiale. Collisioni approssimate. Babylon.js da CDN. Test browser e prestazioni mobile da effettuare.
